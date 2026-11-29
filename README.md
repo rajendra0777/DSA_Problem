@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/rajendra0777/dsa/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/rajendra0777/dsa/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/rajendra0777/dsa/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/rajendra0777/dsa/tree/master/0509-fibonacci-number) |
 | [2965-find-missing-and-repeated-values](https://github.com/rajendra0777/dsa/tree/master/2965-find-missing-and-repeated-values) |
@@ -136,12 +137,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/rajendra0777/dsa/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rajendra0777/dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/rajendra0777/dsa/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/rajendra0777/dsa/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rajendra0777/dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajendra0777/dsa/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0509-fibonacci-number](https://github.com/rajendra0777/dsa/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/rajendra0777/dsa/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/rajendra0777/dsa/tree/master/0509-fibonacci-number) |
 ## Design
 |  |
